@@ -8,34 +8,29 @@ A summer-training Flutter chat app designed to help people communicate — inclu
 
 ## Features
 
-- Chat between users with Firebase
-- Microphone-assisted messaging idea for illiterate users
-- Dark/light theme persisted with SharedPreferences
-- BLoC state management and clean-architecture structure
+- Onboarding, login and register screens
+- Chat list, chat details, user search and profile screens (`lib/modules/`)
+- Firebase Auth/Firestore/Storage/Messaging dependencies
+- Cubit/BLoC state management
 
 ## Tech Stack
 
-- Flutter · Dart · BLoC
+- Flutter · Dart · flutter_bloc
 - Firebase · SharedPreferences
 
 ## Getting Started
+
+> Archived learning code: `pubspec.yaml` pins Dart `<3.0.0` with era-appropriate dependencies, so a current Flutter SDK will require a dependency/SDK migration before it builds. It was not re-verified on a modern toolchain in the 2026 portfolio pass. Running it also requires your own Firebase project configuration.
 
 ```bash
 flutter pub get
 flutter run
 ```
 
-Checks:
-
-```bash
-flutter analyze
-flutter test
-```
-
 ## Status
 
-Summer training project (2022). Supervisor: Eng. Abdullah Mansour.
+Archived summer training project (2022). Supervisor: Eng. Abdullah Mansour. Kept as a record of early Flutter learning; not actively maintained.
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-169830284/)
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
