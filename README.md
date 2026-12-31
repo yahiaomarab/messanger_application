@@ -33,4 +33,4 @@ Archived summer training project (2022). Supervisor: Eng. Abdullah Mansour. Kept
 
 ---
 
-**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer
+**Author:** [Yahia Omar](https://github.com/yahiaomarab) — Flutter & Applied AI Engineer · [LinkedIn](https://www.linkedin.com/in/yahia-omar-019b70238/)
